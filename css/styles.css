@@ -435,26 +435,26 @@ textarea {
   color: var(--ink-on-dark);
   position: relative;
   border-bottom: 4px solid var(--lime);
-  padding: 40px 0 56px;
+  padding: 28px 0 44px;
 }
 
 @media (min-width: 980px) {
   .hero {
-    padding: 58px 0 72px;
+    padding: 40px 0 52px;
   }
 }
 
 .hero-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 36px;
+  gap: 30px;
   align-items: center;
 }
 
 @media (min-width: 980px) {
   .hero-grid {
-    grid-template-columns: 1.05fr 1.15fr;
-    gap: 48px;
+    grid-template-columns: 1.25fr 0.85fr;
+    gap: 44px;
   }
 }
 
@@ -526,20 +526,28 @@ textarea {
 
 .hero-frame {
   position: relative;
-  max-width: 440px;
+  max-width: 310px;
   margin-inline: auto;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 2px solid rgba(164, 230, 25, 0.55);
   background: var(--bg-ink-2);
-  box-shadow: 0 28px 64px -20px rgba(0, 0, 0, 0.75);
+  box-shadow: 0 24px 54px -18px rgba(0, 0, 0, 0.72);
 }
 
-.hero-frame img {
+@media (min-width: 980px) {
+  .hero-frame {
+    max-width: 340px;
+  }
+}
+
+.hero-frame > img {
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: center;
+  object-fit: contain;
+  display: block;
+  background: var(--bg-ink-2);
 }
 
 .hero-spec-strip {
