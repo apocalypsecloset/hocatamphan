@@ -1337,16 +1337,19 @@ textarea {
 
 @media (min-width: 820px) {
   .modal-content {
-    grid-template-columns: 1.15fr 1fr;
+    grid-template-columns: minmax(280px, 390px) 1fr;
+    align-items: start;
     padding: 24px 28px 32px;
   }
 }
 
 .modal-main-photo {
   width: 100%;
+  max-width: 390px;
+  margin-inline: auto;
+  height: auto;
   aspect-ratio: 3 / 4;
-  max-height: 76vh;
-  object-fit: contain;
+  object-fit: cover;
   border-radius: var(--radius-md);
   background: var(--bg-ink-2);
   border: 1px solid var(--border-light);
@@ -1356,7 +1359,8 @@ textarea {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 10px;
+  margin: 10px auto 0;
+  max-width: 390px;
 }
 
 .modal-thumb {
