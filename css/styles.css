@@ -246,9 +246,8 @@ textarea {
     gap: 10px;
   }
 
-  .header-actions .btn-lime {
-    padding: 8px 11px;
-    font-size: 0.8rem;
+  body:not(.admin-body) .header-actions .btn-lime {
+    display: none;
   }
 }
 
