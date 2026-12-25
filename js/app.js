@@ -8,11 +8,10 @@
   const LOCAL_STORAGE_KEY = "hctp_local_tanks_v1";
 
   const CATEGORY_LABELS = {
-    "ho-cong-nghe": "Hồ Công Nghệ",
-    "phao-co": "Phao Cơ Tự Động",
+    "ho-cong-nghe": "Hồ Công Nghệ 4 Lớp Đáy",
+    "phao-co": "Phao Cơ Van T",
     "tran-tren": "Lọc Tràn Trên",
-    "ca-koi": "Hồ Cá Koi Kính",
-    "ca-rong": "Hồ Cá Rồng",
+    "tiet-kiem": "Phân Khúc Tiết Kiệm",
   };
 
   const STATUS_LABELS = {
@@ -197,7 +196,7 @@
 
     gridEl.innerHTML = filtered
       .map((tank) => {
-        const images = Array.isArray(tank.images) && tank.images.length > 0 ? tank.images : ["assets/tank-hero-arowana.jpg"];
+        const images = Array.isArray(tank.images) && tank.images.length > 0 ? tank.images : ["assets/real-133-cam-den-2.jpg"];
         const cover = images[0];
         const photoBadge =
           images.length > 1
@@ -263,7 +262,7 @@
     const tank = state.tanks.find((t) => t.id === tankId);
     if (!tank || !modalBackdrop || !modalBody) return;
 
-    const images = Array.isArray(tank.images) && tank.images.length > 0 ? tank.images : ["assets/tank-hero-arowana.jpg"];
+    const images = Array.isArray(tank.images) && tank.images.length > 0 ? tank.images : ["assets/real-133-cam-den-2.jpg"];
     const highlights = Array.isArray(tank.highlights) && tank.highlights.length > 0 ? tank.highlights : [];
 
     modalBody.innerHTML = `

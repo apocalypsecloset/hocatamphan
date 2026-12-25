@@ -1,113 +1,195 @@
 {
   "shop": {
     "name": "Hồ Cá Tam Phan",
+    "owner": "e.TAM",
     "phone": "0338888201",
     "phoneDisplay": "0338.888.201",
     "zaloUrl": "https://zalo.me/0338888201",
+    "facebookUrl": "https://www.facebook.com/tam.phan.328470",
     "address": "Ngã 4 Dầu Giây - Đồng Nai",
-    "specialty": "Tư Vấn - Thi Công Hồ Công Nghệ Mới, Phao Cơ, Tràn Trên"
+    "specialty": "Tư Vấn, Thiết Kế, Thi Công Hồ Công Nghệ 4 Lớp Đáy, Phao Cơ Van T, Tràn Trên — Thu Cũ Đổi Mới, Hỗ Trợ Trả Góp"
   },
   "tanks": [
     {
-      "id": "ho-cong-nghe-ca-rong-1m8",
-      "title": "Hồ Công Nghệ Cá Rồng 1m8 Giấu Ống Toàn Phần",
+      "id": "ho-cong-nghe-133x68x68-cam-den",
+      "title": "Mẫu Công Nghệ 133×68×68 (12li - 1mst) Ống Cam-Đen",
       "category": "ho-cong-nghe",
-      "categoryLabel": "Hồ Công Nghệ",
-      "dimensions": "180 × 68 × 81 cm",
-      "glass": "Kính siêu trong 12mm",
-      "filterSystem": "Lọc tràn dưới 5 ngăn, hút đáy & hút mặt giấu ống",
+      "categoryLabel": "Hồ Công Nghệ 4 Lớp Đáy",
+      "dimensions": "133 × 68 × 68 cm",
+      "glass": "Kính 12ly — 1 mặt siêu trong (1mst)",
+      "filterSystem": "Lọc tràn dưới 4 ô + Dàn mưa 3 tầng + Ống Cam-Đen + Full vật liệu lọc",
       "price": "",
-      "priceText": "Liên hệ báo giá",
+      "priceText": "Full bộ chỉ 1X (vừa)",
       "status": "available",
       "statusLabel": "Sẵn hàng",
       "featured": true,
-      "createdAt": "2026-12-25",
-      "summary": "Thiết kế chuyên biệt cho Cá Rồng size lớn: toàn bộ đường ống hút đáy, hút mặt và thổi luồng đi âm thẩm mỹ, tối ưu gom phân sạch trong 5 phút.",
+      "createdAt": "2026-12-22",
+      "summary": "Mẫu hồ công nghệ lắp thực tế phòng khách: đi ống PVC Cam-Đen khóa van từng nhánh sắc nét, dàn mưa 3 tầng khắc Hồ Cá Tam Phan, sẵn full J-mat, sứ lọc, bông lọc và bơm điều khiển.",
       "highlights": [
-        "Hút đáy kép + hút mặt tự xoay loại bỏ váng dầu và cặn lơ lửng",
-        "Đường keo đen sắc nét, kính siêu trong mài vi tính an toàn",
-        "Tủ chân hợp kim nhôm đen nhám chống nước 100%, đóng mở êm",
-        "Tích hợp sẵn chờ phao cơ cấp nước tự động & van xả đáy"
+        "Kích thước chuẩn 133 × 68 × 68 cm, kính 12ly có 1 mặt siêu trong ngắm cá nét căng",
+        "Hệ lọc tràn dưới 4 ô quan sát trực tiếp vật liệu lọc + dàn mưa 3 tầng tách phân hiệu quả",
+        "Đi ống PVC phối màu Cam-Đen chuẩn kỹ thuật, bơm có bộ điều khiển điện tử",
+        "Hỗ trợ giao lưu thu cũ đổi mới & trả góp linh hoạt tại Đồng Nai"
       ],
       "images": [
-        "assets/tank-hero-arowana.jpg",
-        "assets/tank-phao-co.jpg"
+        "assets/real-133-cam-den-2.jpg",
+        "assets/real-133-cam-den-1.jpg"
       ]
     },
     {
-      "id": "ho-phao-co-tu-dong-1m5",
-      "title": "Hồ Công Nghệ Phao Cơ Cấp Nước Tự Động 1m5",
+      "id": "phao-co-van-t-139x68x68-do-den",
+      "title": "Mẫu Phao Cơ Van T 4 Lớp Đáy 139×68×68 (12li mvt)",
       "category": "phao-co",
-      "categoryLabel": "Phao Cơ Tự Động",
-      "dimensions": "150 × 60 × 70 cm",
-      "glass": "Kính Việt Nhật 10mm",
-      "filterSystem": "Lọc tràn dưới + Phao cơ tự châm nước & chống tràn",
+      "categoryLabel": "Phao Cơ Van T",
+      "dimensions": "139 × 68 × 68 cm",
+      "glass": "Kính 12ly mài vi tính (12li mvt)",
+      "filterSystem": "4 lớp đáy + Phao cơ Van T + Dàn mưa 3 tầng Đỏ-Đen + Bơm biến tần",
       "price": "",
-      "priceText": "Liên hệ báo giá",
+      "priceText": "Phân khúc tầm trung · IB giá",
       "status": "order",
       "statusLabel": "Đặt thi công",
       "featured": true,
-      "createdAt": "2026-12-24",
-      "summary": "Giải pháp cho người bận rộn: hệ phao cơ bền bỉ tự bù nước bay hơi, mở 1 van là xả cặn thay nước không cần xách xô, không lo tràn nhà.",
+      "createdAt": "2026-12-21",
+      "summary": "Phân khúc tầm trung dễ tiếp cận cho anh em chơi cá: kết cấu 4 lớp đáy chắc chắn, tích hợp phao cơ Van T thay nước nhàn tênh, phối ống Đỏ-Đen cực nổi bật.",
       "highlights": [
-        "Phao cơ cơ học cao cấp chống kẹt, không phụ thuộc điện tử dễ hỏng",
-        "Đường ống PVC áp lực đi gọn chuẩn kỹ thuật, có khóa từng nhánh",
-        "Ngăn vi sinh thể tích lớn giúp nước trong vắt, ổn định pH lâu dài",
-        "Thi công trọn gói tận nơi khu vực Dầu Giây, Đồng Nai & lân cận"
+        "Kết cấu 4 lớp đáy chuẩn công nghệ mới, gom phân đáy nhanh sạch",
+        "Phao cơ tích hợp Van T chống tràn an toàn, dễ thao tác xả cặn từng ngăn",
+        "Dàn mưa 3 tầng khắc Hồ Cá Tam Phan - 033 8888 201 đồng bộ ống Đỏ-Đen",
+        "Bơm điều khiển điện tử chạy êm, phù hợp phòng khách & nhà phố"
       ],
       "images": [
-        "assets/tank-phao-co.jpg",
-        "assets/tank-hero-arowana.jpg"
+        "assets/real-139-phao-co-do-1.jpg",
+        "assets/real-139-phao-co-do-2.jpg"
       ]
     },
     {
-      "id": "ho-loc-tran-tren-1m2",
-      "title": "Hồ Lọc Tràn Trên Công Nghệ Mới 1m2 Siêu Êm",
-      "category": "tran-tren",
-      "categoryLabel": "Lọc Tràn Trên",
-      "dimensions": "120 × 50 × 60 cm",
-      "glass": "Kính Việt Nhật 10mm",
-      "filterSystem": "Hộp lọc tràn trên 4 ngăn + luồng đẩy sạch đáy",
+      "id": "phao-co-van-t-cam-trang-phong-khach",
+      "title": "Hồ Công Nghệ Phao Cơ Van T Ống Cam-Trắng",
+      "category": "phao-co",
+      "categoryLabel": "Phao Cơ Van T",
+      "dimensions": "133×68×68 / 155×60×68 / 168×68×68 cm",
+      "glass": "Kính 12ly siêu trong / mài vi tính",
+      "filterSystem": "Phao cơ Van T bầu kiểm trong suốt + Dàn mưa 3 tầng + Ống Cam-Trắng",
       "price": "",
-      "priceText": "Liên hệ báo giá",
+      "priceText": "Liên hệ báo giá (1X – 2X)",
+      "status": "order",
+      "statusLabel": "Đặt thi công",
+      "featured": true,
+      "createdAt": "2026-12-19",
+      "summary": "Công trình bàn giao tận phòng khách: bộ phao cơ Van T kết hợp bầu kiểm trong suốt dễ theo dõi dòng chảy, phối ống Cam-Trắng sáng sạch và khung chân đen tối giản.",
+      "highlights": [
+        "Bầu kiểm dòng trong suốt kết hợp phao cơ Van T kiểm soát mực nước chuẩn xác",
+        "Hệ van khóa xả đáy từng ngăn bố trí mặt trước, bảo trì không cần chui sâu",
+        "Dàn mưa 3 tầng cam nổi bật + tranh nền 3D theo sở thích gia chủ",
+        "Thi công trọn gói theo đúng diện tích chỗ đặt tại nhà khách"
+      ],
+      "images": [
+        "assets/real-phao-co-cam-trang-1.jpg",
+        "assets/real-phao-co-cam-trang-2.jpg",
+        "assets/real-phao-co-cam-trang-3.jpg"
+      ]
+    },
+    {
+      "id": "ho-cong-nghe-vang-den-banh-xe",
+      "title": "Mẫu Công Nghệ Ống Vàng-Đen Chân Bánh Xe Di Động",
+      "category": "ho-cong-nghe",
+      "categoryLabel": "Hồ Công Nghệ 4 Lớp Đáy",
+      "dimensions": "133 × 68 × 68 cm (nhận làm theo size)",
+      "glass": "Kính 12ly — 1 mặt siêu trong",
+      "filterSystem": "Lọc tràn dưới + Dàn mưa 3 tầng Vàng-Đen + Đèn LED + Chân bánh xe",
+      "price": "",
+      "priceText": "Full bộ chỉ 1X · IB báo giá",
       "status": "available",
       "statusLabel": "Sẵn hàng",
       "featured": false,
-      "createdAt": "2026-12-23",
-      "summary": "Gọn gàng cho nhà phố, văn phòng hoặc phòng khách vừa: hộp lọc tràn trên đồng bộ màu đen nhám, dễ vệ sinh bông lọc chỉ trong 2 phút.",
+      "createdAt": "2026-12-20",
+      "summary": "Tông đen-vàng cực thể thao với mũi tên chỉ luồng nước trực quan, tích hợp khung đế bánh xe chịu lực tiện di chuyển khi sắp xếp lại không gian nhà.",
       "highlights": [
-        "Hộp lọc tràn trên 4 ngăn tách phân cơ học & ngăn vi sinh riêng biệt",
-        "Hệ thổi luồng kín đẩy phân về bơm gọn gàng, nước luôn trong",
-        "Bơm siêu êm độ ồn thấp, tiết kiệm điện vận hành 24/7",
-        "Phù hợp nuôi cá thủy sinh, cá vàng, cá đĩa, cá rồng size vừa"
+        "Hệ ống PVC phối màu Vàng-Đen nổi bật, dàn mưa 3 tầng đồng bộ khắc logo xưởng",
+        "Gắn sẵn đèn LED chiếu sáng bể và bộ điều khiển bơm gọn mặt trước",
+        "Khung thép sơn đen dày dặn, tùy chọn có bánh xe chịu tải hoặc chân cố định",
+        "Nhận giao lưu thu cũ đổi mới & hỗ trợ trả góp"
       ],
       "images": [
-        "assets/tank-tran-tren.jpg"
+        "assets/real-vang-den-1.jpg",
+        "assets/real-vang-den-2.jpg"
       ]
     },
     {
-      "id": "ho-ca-koi-kinh-2m2",
-      "title": "Hồ Cá Koi Kính Cường Lực 2m2 Lọc Công Nghệ",
-      "category": "ca-koi",
-      "categoryLabel": "Hồ Cá Koi Kính",
-      "dimensions": "220 × 90 × 85 cm",
-      "glass": "Kính cường lực 15mm",
-      "filterSystem": "Hút đáy đôi + Hút mặt + Phao cơ chống tràn",
+      "id": "ho-cong-nghe-168x68x68-tu-canh-mo",
+      "title": "Mẫu Công Nghệ 4 Lớp Đáy 168×68×68 Tủ Cánh Mở",
+      "category": "ho-cong-nghe",
+      "categoryLabel": "Hồ Công Nghệ 4 Lớp Đáy",
+      "dimensions": "168 × 68 × 68 cm (có bản 155×60×68)",
+      "glass": "Kính 12ly — 1 mặt siêu trong + Kiềng giằng",
+      "filterSystem": "4 lớp đáy + Phao cơ tích hợp Van T + Lọc 4 ô + Tủ khung cánh mở",
+      "price": "",
+      "priceText": "Chỉ 2X · Hỗ trợ trả góp",
+      "status": "order",
+      "statusLabel": "Đặt thi công",
+      "featured": true,
+      "createdAt": "2026-12-18",
+      "summary": "Dòng hồ cỡ lớn cho Cá Rồng, Cá Hổ hoặc cộng đồng săn mồi: giằng kiềng kính siêu chắc, dàn ống Cam-Trắng 4 đường xả độc lập ẩn gọn sau bộ cánh tủ mở rộng.",
+      "highlights": [
+        "Kích thước lớn 168 × 68 × 68 cm hoặc 155 × 60 × 68 cm, kính 12ly 1 mặt siêu trong",
+        "Kiềng giằng kính trên chắc chắn, khoan lỗ chuẩn xác từng milimet tại xưởng",
+        "4 cửa sổ lọc rộng rãi, 4 van xả cặn bố trí ngay mặt trước cực tiện vệ sinh",
+        "Khung tủ cánh mở 2 bên thẩm mỹ, dễ bảo trì toàn bộ hệ lọc"
+      ],
+      "images": [
+        "assets/real-bonsai-tu-mo-1.jpg",
+        "assets/real-bonsai-tu-mo-2.jpg",
+        "assets/real-bonsai-tu-mo-3.jpg"
+      ]
+    },
+    {
+      "id": "ho-cong-nghe-khung-cam-do-den",
+      "title": "Hồ Công Nghệ Khung Sắt Cam — Ống Đỏ-Đen Bơm Biến Tần",
+      "category": "ho-cong-nghe",
+      "categoryLabel": "Hồ Công Nghệ 4 Lớp Đáy",
+      "dimensions": "Thi công theo kích thước (1m2 – 1m8)",
+      "glass": "Kính 12ly mài vi tính + Tranh sen 3D",
+      "filterSystem": "Lọc 4 ô + Hệ ống Đỏ-Đen + Bơm biến tần AC + Tấm lọc J-mat",
       "price": "",
       "priceText": "Liên hệ báo giá",
       "status": "order",
       "statusLabel": "Đặt thi công",
-      "featured": true,
-      "createdAt": "2026-12-22",
-      "summary": "Ngắm cá Koi trực diện ngang tầm mắt ngay hiên nhà hoặc phòng khách với mặt kính cường lực 15mm siêu trong và hệ lọc công suất lớn.",
+      "featured": false,
+      "createdAt": "2026-12-15",
+      "summary": "Phối màu cá tính theo yêu cầu gia chủ: khung sắt gia cường sơn cam nổi bật, đi ống Đỏ-Đen đối xứng cùng bơm biến tần AC tiết kiệm điện.",
       "highlights": [
-        "Kính cường lực 15mm chịu áp lực nước lớn, giằng chịu lực chuẩn kỹ thuật",
-        "Hệ hút đáy đôi kết hợp sủi oxy hòa tan giúp cá Koi khỏe, lên màu đẹp",
-        "Tích hợp phao cơ cấp nước mới tự động và ống xả tràn an toàn",
-        "Khảo sát mặt bằng & lên bản vẽ kích thước miễn phí tại Đồng Nai"
+        "Nhận sơn khung sắt và phối màu ống PVC (Cam, Đỏ, Vàng, Trắng, Đen) theo phong thủy",
+        "Trang bị bơm biến tần AC mạnh mẽ, tiết kiệm điện, vận hành êm ái",
+        "4 van xả đáy độc lập kết hợp mũi tên chỉ chiều nước thẩm mỹ",
+        "Thi công, vận chuyển và lắp đặt hoàn thiện tận nơi"
       ],
       "images": [
-        "assets/tank-koi-glass.jpg"
+        "assets/real-khung-cam-do-den.jpg"
+      ]
+    },
+    {
+      "id": "combo-ho-loc-tran-duoi-2tr2",
+      "title": "Combo Hồ Lọc Tràn Dưới Tiết Kiệm — Full Vật Liệu & Bơm",
+      "category": "tiet-kiem",
+      "categoryLabel": "Phân Khúc Tiết Kiệm",
+      "dimensions": "Size gọn đẹp (IB e.TAM báo kích thước sẵn)",
+      "glass": "Kính cường lực / Việt Nhật",
+      "filterSystem": "Lọc tràn dưới 3 ngăn sẵn full sứ thanh, bông lọc & bơm",
+      "price": "2200000",
+      "priceText": "2.200.000 đ",
+      "status": "available",
+      "statusLabel": "Sẵn hàng",
+      "featured": false,
+      "createdAt": "2026-12-03",
+      "summary": "Lựa chọn cực mềm cho anh em mới chơi hoặc cần thêm hồ nuôi phụ: đầy đủ bể kính, chân sắt, lọc tràn dưới 3 ngăn kèm full sứ lọc thanh, mút xanh và máy bơm, mua về thả cá ngay.",
+      "highlights": [
+        "Giá trọn bộ chỉ 2.200.000 đ — sẵn hồ, chân sắt, hộp lọc tràn dưới",
+        "Đã có sẵn full sứ lọc vi sinh, bùi nhùi/bông lọc và máy bơm vận hành ổn định",
+        "Tặng kèm phông nền 3D gọn đẹp, đi ống gọn gàng có van khóa chỉnh nước",
+        "Xem trực tiếp tại xưởng Ngã 4 Dầu Giây hoặc nhắn Zalo 0338.888.201 giữ hồ"
+      ],
+      "images": [
+        "assets/real-combo-2tr2.jpg"
       ]
     }
   ]

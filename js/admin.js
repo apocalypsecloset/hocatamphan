@@ -11,10 +11,10 @@
   const MAX_PHOTOS = 6;
 
   const CATEGORY_LABELS = {
-    "ho-cong-nghe": "Hồ Công Nghệ",
-    "phao-co": "Phao Cơ Tự Động",
+    "ho-cong-nghe": "Hồ Công Nghệ 4 Lớp Đáy",
+    "phao-co": "Phao Cơ Van T",
     "tran-tren": "Lọc Tràn Trên",
-    "ca-koi": "Hồ Cá Koi Kính",
+    "tiet-kiem": "Phân Khúc Tiết Kiệm",
   };
 
   const STATUS_LABELS = {
@@ -324,7 +324,7 @@
 
     listEl.innerHTML = state.tanks
       .map((tank) => {
-        const thumb = Array.isArray(tank.images) && tank.images[0] ? tank.images[0] : "assets/tank-hero-arowana.jpg";
+        const thumb = Array.isArray(tank.images) && tank.images[0] ? tank.images[0] : "assets/real-133-cam-den-2.jpg";
         const statusLabel = tank.statusLabel || STATUS_LABELS[tank.status] || "Sẵn hàng";
         return `
           <div class="admin-item">
