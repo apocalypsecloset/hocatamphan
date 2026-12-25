@@ -126,6 +126,10 @@ textarea {
   outline-offset: 3px;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 .tabular {
   font-variant-numeric: tabular-nums;
 }
@@ -208,15 +212,44 @@ textarea {
 .brand-name {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.18rem;
+  font-size: 1.05rem;
   letter-spacing: -0.02em;
   color: var(--lime);
+  white-space: nowrap;
 }
 
 .brand-sub {
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   color: var(--ink-muted-dark);
   margin-top: 2px;
+  white-space: nowrap;
+}
+
+@media (min-width: 560px) {
+  .brand-name {
+    font-size: 1.18rem;
+  }
+
+  .brand-sub {
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 479px) {
+  .brand-logo-wrap {
+    width: 42px;
+    height: 42px;
+  }
+
+  .header-inner {
+    min-height: 64px;
+    gap: 10px;
+  }
+
+  .header-actions .btn-lime {
+    padding: 8px 11px;
+    font-size: 0.8rem;
+  }
 }
 
 .main-nav {
@@ -607,6 +640,11 @@ textarea {
     align-items: center;
     justify-content: space-between;
   }
+
+  .search-box {
+    width: 320px;
+    flex: 0 0 320px;
+  }
 }
 
 .filter-pills {
@@ -640,8 +678,7 @@ textarea {
 
 .search-box {
   position: relative;
-  min-width: 240px;
-  flex: 0 1 320px;
+  width: 100%;
 }
 
 .search-box svg {
