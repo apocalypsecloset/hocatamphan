@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng Hồ Cá Mới — Quản Lý Sản Phẩm | Hồ Cá Tam Phan</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0b1205" />
+  <link rel="icon" type="image/jpeg" href="assets/logo-ho-ca-tam-phan.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Bricolage+Grotesque:wght@700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="admin-body">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo-ho-ca-tam-phan.jpg" alt="Logo Hồ Cá Tam Phan" class="brand-logo" width="52" height="52" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Quản Lý Hồ Cá Tam Phan</span>
+          <span class="brand-sub">Upload hình ảnh &amp; thông tin hồ công nghệ mới</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-lime btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Xem Trang Khách
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="container">
+      <!-- GitHub Sync Configuration Banner -->
+      <section class="sync-panel" aria-label="Cấu hình đồng bộ GitHub">
+        <div class="sync-header">
+          <div>
+            <div class="sync-status">
+              <span class="sync-dot" id="syncDot"></span>
+              <span id="syncStatusText">Chế độ Xem Trước Trên Máy (chưa kết nối GitHub Token)</span>
+            </div>
+            <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-muted-dark);">
+              Kết nối GitHub Token 1 lần để mỗi lần anh upload hình &amp; thông tin hồ cá là web tự cập nhật công khai cho tất cả khách hàng sau ~30 giây.
+            </p>
+          </div>
+          <button type="button" class="btn btn-outline-dark btn-sm" id="toggleSyncConfig">
+            Cài Đặt Kết Nối GitHub
+          </button>
+        </div>
+
+        <div class="sync-fields" id="syncConfigFields" hidden>
+          <div class="form-row-2">
+            <div>
+              <label for="ghRepo">GitHub Repository (owner/repo)</label>
+              <input type="text" id="ghRepo" value="apocalypsecloset/hocatamphan" placeholder="apocalypsecloset/hocatamphan" />
+            </div>
+            <div>
+              <label for="ghBranch">Nhánh (Branch)</label>
+              <input type="text" id="ghBranch" value="main" placeholder="main" />
+            </div>
+          </div>
+          <div>
+            <label for="ghToken">GitHub Personal Access Token (chỉ lưu trong trình duyệt của anh, không lộ lên web)</label>
+            <input type="password" id="ghToken" placeholder="ghp_... hoặc github_pat_..." autocomplete="off" />
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <button type="button" class="btn btn-lime btn-sm" id="saveGhConfig">Lưu &amp; Kiểm Tra Kết Nối</button>
+            <button type="button" class="btn btn-outline-dark btn-sm" id="clearGhConfig">Ngắt Kết Nối</button>
+            <span id="ghTestResult" style="font-size:0.85rem;color:var(--lime);"></span>
+          </div>
+        </div>
+      </section>
+
+      <div class="admin-layout">
+        <!-- Upload / Edit Tank Form -->
+        <section class="admin-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <h2 id="formHeading">Đăng Mẫu Hồ Cá Mới</h2>
+            <button type="button" class="btn btn-outline-light btn-sm" id="cancelEditBtn" hidden>Hủy sửa</button>
+          </div>
+          <p class="admin-card-sub">
+            Chụp ảnh hồ bằng điện thoại, chọn tải lên và điền thông số bên dưới. Ảnh tự động nén gọn sắc nét để trang tải nhanh.
+          </p>
+
+          <form id="tankForm" class="form-grid">
+            <input type="hidden" id="editingId" value="" />
+
+            <div class="field">
+              <label for="photoInput">Hình ảnh hồ cá (chọn 1 – 6 ảnh, ảnh đầu tiên là ảnh đại diện)</label>
+              <div class="upload-dropzone" id="dropzone">
+                <input type="file" id="photoInput" accept="image/*" multiple />
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 8px;color:var(--emerald);" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <div style="font-weight:700;font-size:0.95rem;">Bấm để chọn ảnh từ điện thoại / máy tính hoặc kéo thả vào đây</div>
+                <div style="font-size:0.82rem;color:var(--ink-muted);margin-top:4px;">Hỗ trợ JPG, PNG, WebP · Tự động tối ưu dung lượng</div>
+              </div>
+              <div class="upload-preview-grid" id="photoPreviewGrid"></div>
+            </div>
+
+            <div class="field">
+              <label for="fTitle">Tên mẫu hồ *</label>
+              <input type="text" id="fTitle" required placeholder="Ví dụ: Hồ Công Nghệ Cá Rồng 1m8 Full Giấu Ống" />
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="fCategory">Dòng công nghệ *</label>
+                <select id="fCategory" required>
+                  <option value="ho-cong-nghe">Hồ Công Nghệ</option>
+                  <option value="phao-co">Phao Cơ Tự Động</option>
+                  <option value="tran-tren">Lọc Tràn Trên</option>
+                  <option value="ca-koi">Hồ Cá Koi Kính</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fStatus">Tình trạng *</label>
+                <select id="fStatus" required>
+                  <option value="available">Sẵn hàng</option>
+                  <option value="order">Đặt thi công</option>
+                  <option value="sold">Đã giao khách</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="fDimensions">Kích thước (Dài × Rộng × Cao) *</label>
+                <input type="text" id="fDimensions" required placeholder="Ví dụ: 150 × 60 × 70 cm" />
+              </div>
+              <div class="field">
+                <label for="fGlass">Chất liệu &amp; độ dày kính</label>
+                <input type="text" id="fGlass" placeholder="Ví dụ: Kính siêu trong 12mm" />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="fFilter">Hệ thống lọc &amp; công nghệ *</label>
+                <input type="text" id="fFilter" required placeholder="Ví dụ: Tràn dưới 5 ngăn + Phao cơ tự động" />
+              </div>
+              <div class="field">
+                <label for="fPrice">Giá bán VNĐ (để trống = Liên hệ báo giá)</label>
+                <input type="number" id="fPrice" min="0" step="100000" placeholder="Ví dụ: 12500000" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="fSummary">Mô tả ngắn cho khách xem *</label>
+              <textarea id="fSummary" rows="3" required placeholder="Mô tả ưu điểm nổi bật của mẫu hồ, phù hợp nuôi cá gì, dễ vệ sinh ra sao..."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="fHighlights">Thông số / điểm nổi bật (mỗi dòng 1 ý)</label>
+              <textarea id="fHighlights" rows="3" placeholder="Hút đáy kép + hút mặt giấu ống thẩm mỹ&#10;Tích hợp phao cơ cấp nước &amp; chống tràn&#10;Chân tủ nhôm hợp kim chống nước 100%"></textarea>
+            </div>
+
+            <div id="publishProgress" style="font-size:0.88rem;font-weight:700;color:var(--emerald);" hidden></div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <button type="submit" class="btn btn-lime" id="submitBtn">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                Đăng Mẫu Hồ Lên Web
+              </button>
+              <button type="button" class="btn btn-outline-light" id="resetFormBtn">Nhập lại từ đầu</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Existing Tanks List -->
+        <section class="admin-card">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;">
+            <h2>Danh Sách Hồ Hiện Có (<span id="adminTotalCount">0</span>)</h2>
+            <button type="button" class="btn btn-outline-light btn-sm" id="exportJsonBtn">Tải tanks.json</button>
+          </div>
+          <p class="admin-card-sub">
+            Bấm <strong>Sửa</strong> để cập nhật giá, ảnh hoặc chuyển trạng thái "Đã giao khách".
+          </p>
+
+          <div class="admin-list" id="adminTankList"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

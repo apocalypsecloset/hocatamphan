@@ -1,0 +1,114 @@
+{
+  "shop": {
+    "name": "Hồ Cá Tam Phan",
+    "phone": "0338888201",
+    "phoneDisplay": "0338.888.201",
+    "zaloUrl": "https://zalo.me/0338888201",
+    "address": "Ngã 4 Dầu Giây - Đồng Nai",
+    "specialty": "Tư Vấn - Thi Công Hồ Công Nghệ Mới, Phao Cơ, Tràn Trên"
+  },
+  "tanks": [
+    {
+      "id": "ho-cong-nghe-ca-rong-1m8",
+      "title": "Hồ Công Nghệ Cá Rồng 1m8 Giấu Ống Toàn Phần",
+      "category": "ho-cong-nghe",
+      "categoryLabel": "Hồ Công Nghệ",
+      "dimensions": "180 × 68 × 81 cm",
+      "glass": "Kính siêu trong 12mm",
+      "filterSystem": "Lọc tràn dưới 5 ngăn, hút đáy & hút mặt giấu ống",
+      "price": "",
+      "priceText": "Liên hệ báo giá",
+      "status": "available",
+      "statusLabel": "Sẵn hàng",
+      "featured": true,
+      "createdAt": "2026-12-25",
+      "summary": "Thiết kế chuyên biệt cho Cá Rồng size lớn: toàn bộ đường ống hút đáy, hút mặt và thổi luồng đi âm thẩm mỹ, tối ưu gom phân sạch trong 5 phút.",
+      "highlights": [
+        "Hút đáy kép + hút mặt tự xoay loại bỏ váng dầu và cặn lơ lửng",
+        "Đường keo đen sắc nét, kính siêu trong mài vi tính an toàn",
+        "Tủ chân hợp kim nhôm đen nhám chống nước 100%, đóng mở êm",
+        "Tích hợp sẵn chờ phao cơ cấp nước tự động & van xả đáy"
+      ],
+      "images": [
+        "assets/tank-hero-arowana.jpg",
+        "assets/tank-phao-co.jpg"
+      ]
+    },
+    {
+      "id": "ho-phao-co-tu-dong-1m5",
+      "title": "Hồ Công Nghệ Phao Cơ Cấp Nước Tự Động 1m5",
+      "category": "phao-co",
+      "categoryLabel": "Phao Cơ Tự Động",
+      "dimensions": "150 × 60 × 70 cm",
+      "glass": "Kính Việt Nhật 10mm",
+      "filterSystem": "Lọc tràn dưới + Phao cơ tự châm nước & chống tràn",
+      "price": "",
+      "priceText": "Liên hệ báo giá",
+      "status": "order",
+      "statusLabel": "Đặt thi công",
+      "featured": true,
+      "createdAt": "2026-12-24",
+      "summary": "Giải pháp cho người bận rộn: hệ phao cơ bền bỉ tự bù nước bay hơi, mở 1 van là xả cặn thay nước không cần xách xô, không lo tràn nhà.",
+      "highlights": [
+        "Phao cơ cơ học cao cấp chống kẹt, không phụ thuộc điện tử dễ hỏng",
+        "Đường ống PVC áp lực đi gọn chuẩn kỹ thuật, có khóa từng nhánh",
+        "Ngăn vi sinh thể tích lớn giúp nước trong vắt, ổn định pH lâu dài",
+        "Thi công trọn gói tận nơi khu vực Dầu Giây, Đồng Nai & lân cận"
+      ],
+      "images": [
+        "assets/tank-phao-co.jpg",
+        "assets/tank-hero-arowana.jpg"
+      ]
+    },
+    {
+      "id": "ho-loc-tran-tren-1m2",
+      "title": "Hồ Lọc Tràn Trên Công Nghệ Mới 1m2 Siêu Êm",
+      "category": "tran-tren",
+      "categoryLabel": "Lọc Tràn Trên",
+      "dimensions": "120 × 50 × 60 cm",
+      "glass": "Kính Việt Nhật 10mm",
+      "filterSystem": "Hộp lọc tràn trên 4 ngăn + luồng đẩy sạch đáy",
+      "price": "",
+      "priceText": "Liên hệ báo giá",
+      "status": "available",
+      "statusLabel": "Sẵn hàng",
+      "featured": false,
+      "createdAt": "2026-12-23",
+      "summary": "Gọn gàng cho nhà phố, văn phòng hoặc phòng khách vừa: hộp lọc tràn trên đồng bộ màu đen nhám, dễ vệ sinh bông lọc chỉ trong 2 phút.",
+      "highlights": [
+        "Hộp lọc tràn trên 4 ngăn tách phân cơ học & ngăn vi sinh riêng biệt",
+        "Hệ thổi luồng kín đẩy phân về bơm gọn gàng, nước luôn trong",
+        "Bơm siêu êm độ ồn thấp, tiết kiệm điện vận hành 24/7",
+        "Phù hợp nuôi cá thủy sinh, cá vàng, cá đĩa, cá rồng size vừa"
+      ],
+      "images": [
+        "assets/tank-tran-tren.jpg"
+      ]
+    },
+    {
+      "id": "ho-ca-koi-kinh-2m2",
+      "title": "Hồ Cá Koi Kính Cường Lực 2m2 Lọc Công Nghệ",
+      "category": "ca-koi",
+      "categoryLabel": "Hồ Cá Koi Kính",
+      "dimensions": "220 × 90 × 85 cm",
+      "glass": "Kính cường lực 15mm",
+      "filterSystem": "Hút đáy đôi + Hút mặt + Phao cơ chống tràn",
+      "price": "",
+      "priceText": "Liên hệ báo giá",
+      "status": "order",
+      "statusLabel": "Đặt thi công",
+      "featured": true,
+      "createdAt": "2026-12-22",
+      "summary": "Ngắm cá Koi trực diện ngang tầm mắt ngay hiên nhà hoặc phòng khách với mặt kính cường lực 15mm siêu trong và hệ lọc công suất lớn.",
+      "highlights": [
+        "Kính cường lực 15mm chịu áp lực nước lớn, giằng chịu lực chuẩn kỹ thuật",
+        "Hệ hút đáy đôi kết hợp sủi oxy hòa tan giúp cá Koi khỏe, lên màu đẹp",
+        "Tích hợp phao cơ cấp nước mới tự động và ống xả tràn an toàn",
+        "Khảo sát mặt bằng & lên bản vẽ kích thước miễn phí tại Đồng Nai"
+      ],
+      "images": [
+        "assets/tank-koi-glass.jpg"
+      ]
+    }
+  ]
+}
